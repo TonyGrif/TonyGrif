@@ -1,7 +1,9 @@
-<h1 align="center"> Hey There 👋 </h1>
+<h1 align="center">Hi, I'm Tony 👋</h1>
+<p align="center">PhD Student · Machine Learning for Particle Accelerators</p>
 
 #### Languages
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://github.com/TonyGrif?tab=repositories&q=&type=&language=python&sort=)
+[![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)](https://github.com/TonyGrif?tab=repositories&q=&type=&language=jupyter+notebook&sort=)
 [![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/TonyGrif?tab=repositories&q=&type=&language=java&sort=)
 [![C++](https://img.shields.io/badge/c++-%23d1304b.svg?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/TonyGrif?tab=repositories&q=&type=&language=c%2B%2B&sort=)
 
@@ -32,5 +34,4 @@
 ![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
 ![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 ![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)
-![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)
 -->
