@@ -1,0 +1,28 @@
+{
+  "sections": [
+    {
+      "title": "{{username}}@github",
+      "fields": [
+        { "key": "Name", "value": "{{name}}" },
+        { "key": "Bio", "value": "{{bio}}" },
+        { "key": "Job Title", "value": "Graduate Research Assistant" },
+        { "key": "University", "value": "Old Dominion University" },
+      ]
+    },
+    {
+      "fields": [
+        { "key": "Languages", "value": "{{languages}}" },
+        { "key": "IDE", "value": "Neovim" },
+        { "key": "Operating System", "value": "NixOS" },
+        { "key": "Keyboard", "value": "Voyager ZSA" },
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        { "key": "Email", "value": "{{email}}" },
+        { "key": "Website", "value": "https://github.com/{{username}}" },
+      ]
+    }
+  ],
+}
