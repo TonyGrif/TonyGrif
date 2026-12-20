@@ -7,20 +7,30 @@
         { "key": "Bio", "value": "PhD Student in Electical & Computer Engineering" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
         { "key": "University", "value": "Old Dominion University" },
-        { "key": "Research", "value": "SciML for Particle Accelerators" }
-      ]
-    },
-    {
-      "fields": [
+        { "key": "Research", "value": "SciML for Particle Accelerators" },
         { "key": "Languages", "value": "{{languages}}" },
         { "key": "Setup", "value": "Neovim, NixOS, Voyager ZSA" }
       ]
     },
     {
-      "title": "- Contact",
+      "title": "Contact",
       "fields": [
         { "key": "Email", "value": "TonyGriffin2000@gmail.com" },
         { "key": "Website", "value": "https://github.com/{{username}}" }
+      ]
+    },
+    {
+      "title": "Currents",
+      "fields": [
+        { "key": "Current.Games", "value": "Street Fighter 6, Kingdome Come Deliverance" },
+        { "key": "Current.Anime", "value": "Neon Genesis Evangelion, Frieren, One Piece" },
+      ]
+    },
+    {
+      "title": "Favorites",
+      "fields": [
+        { "key": "Favorite.Movies", "value": "The Lighthouse" },
+        { "key": "Favorite.Anime", "value": "Neon Genesis Evangelion" }
       ]
     }
   ]
