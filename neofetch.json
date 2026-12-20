@@ -6,7 +6,7 @@
         { "key": "Name", "value": "{{name}}" },
         { "key": "Bio", "value": "{{bio}}" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
-        { "key": "University", "value": "Old Dominion University" },
+        { "key": "University", "value": "Old Dominion University" }
       ]
     },
     {
@@ -14,15 +14,15 @@
         { "key": "Languages", "value": "{{languages}}" },
         { "key": "IDE", "value": "Neovim" },
         { "key": "Operating System", "value": "NixOS" },
-        { "key": "Keyboard", "value": "Voyager ZSA" },
+        { "key": "Keyboard", "value": "Voyager ZSA" }
       ]
     },
     {
       "title": "- Contact",
       "fields": [
         { "key": "Email", "value": "{{email}}" },
-        { "key": "Website", "value": "https://github.com/{{username}}" },
+        { "key": "Website", "value": "https://github.com/{{username}}" }
       ]
     }
-  ],
+  ]
 }
