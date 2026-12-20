@@ -4,7 +4,7 @@
       "title": "{{username}}@github",
       "fields": [
         { "key": "Name", "value": "{{name}}" },
-        { "key": "Bio", "value": "PhD Student in Electical & Computer Engineering" },
+        { "key": "Bio", "value": "PhD Student in Electrical & Computer Engineering" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
         { "key": "University", "value": "Old Dominion University" },
         { "key": "Research", "value": "SciML for Particle Accelerators" },
@@ -16,21 +16,20 @@
       "title": "Contact",
       "fields": [
         { "key": "Email", "value": "TonyGriffin2000@gmail.com" },
-        { "key": "Website", "value": "https://github.com/{{username}}" }
+        { "key": "Website", "value": "https://tonygrif.github.io/" }
       ]
     },
     {
-      "title": "Currents",
+      "title": "About Me",
       "fields": [
-        { "key": "Current.Games", "value": "Street Fighter 6, Kingdome Come Deliverance" },
-        { "key": "Current.Anime", "value": "Neon Genesis Evangelion, Frieren, One Piece" }
+        { "key": "Current.Games", "value": "SF6, KCD1" },
+        { "key": "Current.Anime", "value": "Evangelion, Frieren, One Piece" }
       ]
     },
     {
-      "title": "Favorites",
       "fields": [
         { "key": "Favorite.Movies", "value": "The Lighthouse" },
-        { "key": "Favorite.Anime", "value": "Neon Genesis Evangelion" }
+        { "key": "Favorite.Anime", "value": "Evangelion, Edgerunners" }
       ]
     }
   ]
