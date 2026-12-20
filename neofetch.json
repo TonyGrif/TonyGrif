@@ -4,7 +4,7 @@
       "title": "{{username}}@github",
       "fields": [
         { "key": "Name", "value": "{{name}}" },
-        { "key": "Bio", "value": "{{bio}}" },
+        { "key": "Bio", "value": "PhD Student in Electical & Computer Engineering" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
         { "key": "University", "value": "Old Dominion University" }
       ]
