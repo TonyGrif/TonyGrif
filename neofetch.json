@@ -6,8 +6,8 @@
         { "key": "Name", "value": "{{name}}" },
         { "key": "Bio", "value": "PhD Student in Electical & Computer Engineering" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
-        { "key": "University", "value": "Old Dominion University" }
-        { "key": "Research", "value": "SciML for Particle Accelerators" },
+        { "key": "University", "value": "Old Dominion University" },
+        { "key": "Research", "value": "SciML for Particle Accelerators" }
       ]
     },
     {
