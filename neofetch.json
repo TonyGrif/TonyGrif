@@ -7,20 +7,19 @@
         { "key": "Bio", "value": "PhD Student in Electical & Computer Engineering" },
         { "key": "Job Title", "value": "Graduate Research Assistant" },
         { "key": "University", "value": "Old Dominion University" }
+        { "key": "Research", "value": "SciML for Particle Accelerators" },
       ]
     },
     {
       "fields": [
         { "key": "Languages", "value": "{{languages}}" },
-        { "key": "IDE", "value": "Neovim" },
-        { "key": "Operating System", "value": "NixOS" },
-        { "key": "Keyboard", "value": "Voyager ZSA" }
+        { "key": "Setup", "value": "Neovim, NixOS, Voyager ZSA" }
       ]
     },
     {
       "title": "- Contact",
       "fields": [
-        { "key": "Email", "value": "{{email}}" },
+        { "key": "Email", "value": "TonyGriffin2000@gmail.com" },
         { "key": "Website", "value": "https://github.com/{{username}}" }
       ]
     }
