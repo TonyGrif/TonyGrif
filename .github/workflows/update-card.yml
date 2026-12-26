@@ -34,7 +34,7 @@ jobs:
           # If that happens, wait for it to reset.
           for attempt in 1 2 3 4; do
             if uvx --from git+https://github.com/TonyGrif/gh-neofetch@v0.2.0 \
-              gh-neofetch "$image" "$CONFIG" --username "$username" --svg . \
+              gh-neofetch "$image" "$CONFIG" --username "$username" --svg --invert . \
               2> "$RUNNER_TEMP/errors"; then
               exit 0
             fi
