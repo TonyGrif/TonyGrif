@@ -1,0 +1,59 @@
+# Redraws your profile card every month. Copy this file to
+# .github/workflows/update-card.yml in your profile repository.
+name: Update profile card
+
+on:
+  schedule:
+    - cron: "17 6 1 * *" # 06:17 UTC on the 1st of each month
+  workflow_dispatch: # adds a "Run workflow" button to the Actions tab
+
+env:
+  IMAGE: "" # path to an image in this repository, or "" for your GitHub avatar
+  CONFIG: neofetch.json
+
+permissions:
+  contents: write # to push the updated card
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Draw the card
+        run: |
+          username="$GITHUB_REPOSITORY_OWNER"
+          image="$IMAGE"
+          if [ -z "$image" ]; then
+            image="$RUNNER_TEMP/avatar"
+            curl -fsSL --retry 3 -o "$image" "https://github.com/$username.png?size=460"
+          fi
+
+          # Other jobs can use up GitHub's hourly request limit for this machine.
+          # If that happens, wait for it to reset.
+          for attempt in 1 2 3 4; do
+            if uvx --from git+https://github.com/TonyGrif/gh-neofetch@v0.2.0 \
+              gh-neofetch "$image" "$CONFIG" --username "$username" --svg . \
+              2> "$RUNNER_TEMP/errors"; then
+              exit 0
+            fi
+            cat "$RUNNER_TEMP/errors"
+            if [ "$attempt" = 4 ] || ! grep -q "request limit" "$RUNNER_TEMP/errors"; then
+              exit 1
+            fi
+            echo "Trying again in 20 minutes"
+            sleep 20m
+          done
+
+      - name: Commit the card if it changed
+        run: |
+          git add neofetch-dark.svg neofetch-light.svg
+          if git diff --cached --quiet; then
+            echo "The card has not changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile card"
+          git push

@@ -31,6 +31,17 @@
         { "key": "Favorite.Movies", "value": "The Lighthouse" },
         { "key": "Favorite.Anime", "value": "Evangelion, Edgerunners" }
       ]
+    },
+    {
+      "title": "GitHub Stats",
+      "columns": 2,
+      "fields": [
+        { "key": "Repos", "value": "{{repos}}" },
+        { "key": "Stars", "value": "{{stars}}" },
+        { "key": "Forks", "value": "{{forks}}" },
+        { "key": "Followers", "value": "{{followers}}" },
+        { "key": "Uptime", "value": "{{uptime}}" }
+      ]
     }
   ]
 }
